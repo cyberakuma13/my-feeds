@@ -1,0 +1,77 @@
+# One block per site. The README explains how to add another.
+
+base_url: https://cyberakuma13.github.io/my-feeds/
+
+feeds:
+  - id: warhammer-community          # the feed's file name: warhammer-community.xml
+    title: Warhammer Community
+    homepage: https://www.warhammer-community.com/en-gb/
+    methods:                         # tried in order; the next is a backup for the one before
+      # 1. The news search that the site's own pages use.
+      - type: json_api
+        verb: POST
+        url: https://www.warhammer-community.com/api/search/news/
+        body:
+          sortBy: date_desc
+          category: ""
+          collections: []
+          game_systems: []
+          index: news
+          locale: en-gb
+          page: 0
+          perPage: 24
+          topics: []
+        items: news                  # where the list of articles is in the reply
+        fields:
+          title: title
+          summary: excerpt
+          link: uri
+          image: image.path
+          date: date_universal       # a date with no time
+          category: topics.0.title
+        link_prefix: https://www.warhammer-community.com/en-gb
+        link_suffix: /
+        image_prefix: https://assets.warhammer-community.com/img/
+        # Their image server refuses addresses without an approved size and format.
+        image_suffix: "?width=960&format=webp"
+      # 2. Backup: the article cards on the homepage.
+      - type: page_links
+        urls:
+          - https://www.warhammer-community.com/en-gb/
+        link_pattern: ^/en-gb/(articles|videos|events)/[^/]+/[^/]+/?$
+        require_date: true           # skips the permanent links in the site's menu
+
+  - id: magic-news
+    title: "Magic: The Gathering News"
+    homepage: https://magic.wizards.com/en/news
+    methods:
+      - type: page_links
+        urls:
+          - https://magic.wizards.com/en/news
+          - https://magic.wizards.com/en/news/archive
+        link_pattern: ^/en/news/[^/]+/[^/]+$
+        category_pattern: ^/en/news/([^/]+)/
+        category_names:
+          mtg-arena: MTG Arena
+        card_image: false            # the only picture on these cards is the author's icon
+    article_page:                    # open each new article once for its time and image
+      date_regex: 'publishedDateTime:"([^"]+)"'
+
+# ---------------------------------------------------------------------------
+# Example for a new site. Copy it, remove the "# " at the start of each line,
+# and change the values. Ideas for later: Capcom Unity, AmiAmi news,
+# Tamashii Web news.
+#
+#  - id: example-news
+#    title: Example News
+#    homepage: https://www.example.com/news
+#    browser: true                   # only if the page is empty without a real browser (slower)
+#    methods:
+#      - type: page_links
+#        urls:
+#          - https://www.example.com/news
+#        link_pattern: ^/news/\d+/[^/]+/?$     # the shape of an article's address
+#        category_pattern: ^/([^/]+)/          # optional: takes the category from the address
+#        require_date: true                    # optional: ignore links with no date beside them
+#    article_page: {}                # optional: open each new article once for its image and time
+# ---------------------------------------------------------------------------

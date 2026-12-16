@@ -1,0 +1,98 @@
+name: Update feeds
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours, at 17 minutes past
+  workflow_dispatch:          # the "Run workflow" button
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Does any site need a browser?
+        id: browser
+        run: echo "needed=$(python feedmaker.py --needs-browser)" >> "$GITHUB_OUTPUT"
+
+      - name: Install the browser
+        if: steps.browser.outputs.needed == 'yes'
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Build the feeds
+        id: build
+        continue-on-error: true   # still publish the sites that worked
+        run: python feedmaker.py
+
+      - name: Save what changed
+        run: |
+          git add -A -- state docs
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update feeds"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Pack the feeds
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - name: Publish the feeds
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report a broken feed
+        if: ${{ !cancelled() && steps.build.outcome == 'failure' }}
+        run: |
+          if [ ! -f health-report.md ]; then
+            echo "The feed maker stopped before it could write a report. The run log has the details." > health-report.md
+          fi
+          printf '\n[See the run](%s)\n' "$RUN_URL" >> health-report.md
+          gh label create feed-broken --color D93F0B --description "A site in feeds.yaml stopped working" --force
+          issue=$(gh issue list --label feed-broken --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --body-file health-report.md
+          else
+            gh issue create --title "A feed is broken" --label feed-broken --body-file health-report.md
+          fi
+          echo "::error::At least one site gave no articles. See the feed-broken issue."
+          exit 1   # a failed run makes GitHub send an email
+
+      - name: Close the issue when everything works again
+        if: steps.build.outcome == 'success'
+        run: |
+          for issue in $(gh issue list --label feed-broken --state open --json number --jq '.[].number'); do
+            gh issue close "$issue" --comment "All feeds are working again. [See the run]($RUN_URL)"
+          done
