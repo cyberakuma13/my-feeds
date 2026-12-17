@@ -4,10 +4,20 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-16T23:26:11Z</updated>
+  <updated>2026-12-17T13:24:12Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Congratulations to the 2026 Warhammer Heroes winners</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/" />
+    <published>2026-12-17T13:24:12Z</published>
+    <updated>2026-12-17T13:24:12Z</updated>
+    <category term="Warhammer Heroes" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Celebrating this year’s paragons of Warhammer positivity.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>Christmas Countdown 16: Warcry rules updates</title>
     <id>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates/</id>
