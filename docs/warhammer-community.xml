@@ -4,10 +4,30 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-21T15:42:43Z</updated>
+  <updated>2026-12-21T23:05:56Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Dirge of Morkai | Space Wolves | Warhammer 40,000</title>
+    <id>https://www.warhammer-community.com/en-gb/videos/3ntl6rst/dirge-of-morkai-space-wolves-warhammer-40000/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/videos/3ntl6rst/dirge-of-morkai-space-wolves-warhammer-40000/" />
+    <published>2026-12-21T23:05:56Z</published>
+    <updated>2026-12-21T23:05:56Z</updated>
+    <category term="Warhammer 40,000" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/dirge-of-morkai_thumbnail_16x9-ye6pyj1f3o.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;&amp;quot;Return to ice, until the Wolftime calls...&amp;quot; The Space Wolves honour their dead with Fenrisian funeral rites in this new animation.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/dirge-of-morkai_thumbnail_16x9-ye6pyj1f3o.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Christmas Countdown 21: The Dirge of Morkai</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/" />
+    <published>2026-12-21T23:05:55Z</published>
+    <updated>2026-12-21T23:05:55Z</updated>
+    <category term="Space Wolves" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Hear a Fenrisian funeral song.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>Revealed: 2026 Boxing Day miniatures</title>
     <id>https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/</id>
