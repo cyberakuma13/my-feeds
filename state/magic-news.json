@@ -119,6 +119,22 @@
    "category": "MTG Arena",
    "published": "2026-12-11T18:00:00Z",
    "first_seen": "2026-12-16T23:26:11Z"
+  },
+  "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists": {
+   "title": "Magic: The Gathering® | Star Trek™ Commander Decklists",
+   "summary": "Bring the voyages and stories of Star Trek to your Commander games with four ready-to-play decks featuring the Federation, Klingons, Borg, and more!",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/2dmvMR90kZ4WQ2dtHnt7XD/2b2c69701fc5b6302d85b5427a915114/TRK_Austere_Command_1920x1080.webp",
+   "category": "Announcements",
+   "published": "2026-10-29T17:01:00Z",
+   "first_seen": "2026-12-22T21:33:11Z"
+  },
+  "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026": {
+   "title": "Banned and Restricted Announcement – November 30, 2026",
+   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg",
+   "category": "Announcements",
+   "published": "2026-11-30T15:00:00Z",
+   "first_seen": "2026-12-22T21:33:11Z"
   }
  },
  "page_failures": {}
