@@ -4,10 +4,30 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-24T23:03:19Z</updated>
+  <updated>2026-12-25T15:48:36Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Make it a classic kit Christmas with Made to Orders</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/hwnozk1h/make-it-a-classic-kit-christmas-with-made-to-orders/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/hwnozk1h/make-it-a-classic-kit-christmas-with-made-to-orders/" />
+    <published>2026-12-25T15:48:36Z</published>
+    <updated>2026-12-25T15:48:36Z</updated>
+    <category term="Pre-orders" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/xmas_mto-dec25-1-feature-dihp0ldb6t.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Grab Daemons, the Legion of the Damned, and fan-favourite novels.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/xmas_mto-dec25-1-feature-dihp0ldb6t.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Christmas Day Reveal – The Warhound Titan, now in plastic</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic/" />
+    <published>2026-12-25T15:48:35Z</published>
+    <updated>2026-12-25T15:48:35Z</updated>
+    <category term="Model Reveal" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/1-feature-qjh3kjl4ue.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;See the largest plastic Warhammer miniature ever.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/1-feature-qjh3kjl4ue.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>Watch part 2 of Astartes II right now</title>
     <id>https://www.warhammer-community.com/en-gb/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now/</id>
@@ -487,25 +507,5 @@
     <category term="Warhammer: The Old World" />
     <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/xmascountdown11-1-feature-imftvzf63p.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Stunning artwork showing Bretonnian knights invading the Land of the Dead.&lt;/p&gt;</summary>
     <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/xmascountdown11-1-feature-imftvzf63p.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Warhammer Open: Marseille</title>
-    <id>https://www.warhammer-community.com/en-gb/events/rte8u6kx/warhammer-open-marseille/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/events/rte8u6kx/warhammer-open-marseille/" />
-    <published>2026-12-11T11:59:41Z</published>
-    <updated>2026-12-11T11:59:41Z</updated>
-    <category term="Warhammer 40,000" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/whopen_marseille-ags527qrwu.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Announcing the very first Warhammer Open in France!&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/whopen_marseille-ags527qrwu.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Incredible eBooks and audiobooks at an incredible price</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/ntlohuwh/black-library-live-ebook-and-audiobook-limited-time-offer/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/ntlohuwh/black-library-live-ebook-and-audiobook-limited-time-offer/" />
-    <published>2026-12-11T11:59:40Z</published>
-    <updated>2026-12-11T11:59:40Z</updated>
-    <category term="Black Library" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/warcom-feat-xmpwsja4sl.png?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Can’t make it to Warhammer World? Join the celebration wherever you are.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/warcom-feat-xmpwsja4sl.png?width=960&amp;format=webp" />
   </entry>
 </feed>
