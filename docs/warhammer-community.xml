@@ -4,10 +4,20 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-26T21:59:53Z</updated>
+  <updated>2026-12-27T22:26:26Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Sunday Preview – Even more epic warfare with Legions Imperialis</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/bjyfj8bc/sunday-preview-even-more-epic-warfare-with-legions-imperialis/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/bjyfj8bc/sunday-preview-even-more-epic-warfare-with-legions-imperialis/" />
+    <published>2026-12-27T22:26:26Z</published>
+    <updated>2026-12-27T22:26:26Z</updated>
+    <category term="Sunday preview" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/sundaypreview-dec27-1-feature-esjimnvjp5.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;See next week’s pre-orders for Legions Imperialis, Kill Team, and the Middle-earth Strategy Battle Game.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-21-12/sundaypreview-dec27-1-feature-esjimnvjp5.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>Saturday Pre-orders – Hunt your next target with the Seeker Elite</title>
     <id>https://www.warhammer-community.com/en-gb/articles/seqiro1m/saturday-pre-orders-hunt-your-next-target-with-the-seeker-elite/</id>
@@ -497,15 +507,5 @@
     <category term="Warhammer Plus" />
     <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/1-feature-c0xiqdvrjq.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;</summary>
     <media:thumbnail url="https://assets.warhammer-community.com/img/1-feature-c0xiqdvrjq.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Chaos and Stormcast painting inspired by the new Secret Level trailer</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer/" />
-    <published>2026-12-11T11:59:43Z</published>
-    <updated>2026-12-11T11:59:43Z</updated>
-    <category term="Warhammer Age of Sigmar" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/1-feature-ydmt1hcyfy.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Battle-worn guides for your Age of Sigmar miniatures&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/1-feature-ydmt1hcyfy.jpg?width=960&amp;format=webp" />
   </entry>
 </feed>
