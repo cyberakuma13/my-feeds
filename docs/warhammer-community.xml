@@ -4,10 +4,40 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-29T12:44:52Z</updated>
+  <updated>2026-12-29T21:17:53Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Scribes and Scriveners – John French</title>
+    <id>https://www.warhammer-community.com/en-gb/videos/nmcrejhz/scribes-and-scriveners-john-french/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/videos/nmcrejhz/scribes-and-scriveners-john-french/" />
+    <published>2026-12-29T21:17:53Z</published>
+    <updated>2026-12-29T21:17:53Z</updated>
+    <category term="Warhammer Plus" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/scribe&amp;amp;scriveners_thumb_28-12-ltblpzs2eh.jpeg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/scribe&amp;scriveners_thumb_28-12-ltblpzs2eh.jpeg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Brainboyz try to remember what happened in 2026 on Warhammer TV</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv/" />
+    <published>2026-12-29T21:17:52Z</published>
+    <updated>2026-12-29T21:17:52Z</updated>
+    <category term="Warhammer Plus" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/whplus-dec29-1-feature-t7ixrhme7m.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Plus authors, painting, and the final cut of Astartes II.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/whplus-dec29-1-feature-t7ixrhme7m.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Designers’ notes: Legions Imperialis 2nd edition</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/zjfl0zui/designers-notes-legions-imperialis-2nd-edition/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/zjfl0zui/designers-notes-legions-imperialis-2nd-edition/" />
+    <published>2026-12-29T21:17:51Z</published>
+    <updated>2026-12-29T21:17:51Z</updated>
+    <category term="Legions Imperialis" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/li_newgame-dec29-1-feature-wxcpvshedp.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;See what’s changing in epic-scale Age of Darkness battles.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/li_newgame-dec29-1-feature-wxcpvshedp.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>The Rumour Engine – 29th of December</title>
     <id>https://www.warhammer-community.com/en-gb/articles/k1w263cc/the-rumour-engine-29th-of-december/</id>
@@ -477,35 +507,5 @@
     <category term="Warhammer 40,000" />
     <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.&lt;/p&gt;</summary>
     <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Sunday Preview – Astartes II is nearly here!</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/" />
-    <published>2026-12-13T11:59:49Z</published>
-    <updated>2026-12-13T11:59:49Z</updated>
-    <category term="Sunday preview" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature-vcstmioy0h.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Get your popcorn ready for the latest awesome Warhammer animation.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature-vcstmioy0h.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Christmas Countdown 13: The Traveller’s Tumbrel</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel/" />
-    <published>2026-12-13T11:59:48Z</published>
-    <updated>2026-12-13T11:59:48Z</updated>
-    <category term="Warhammer Age of Sigmar" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/xmascountdown13-1-feature-7jdsoigjim.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Enjoy a free Warhammer Age of Sigmar short story.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/xmascountdown13-1-feature-7jdsoigjim.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Saturday Pre-orders – Seraphon in-store now</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/" />
-    <published>2026-12-12T11:59:47Z</published>
-    <updated>2026-12-12T11:59:47Z</updated>
-    <category term="Pre-orders" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature-bf6em8e0a8.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Enact the Great Plan and visit your local store.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature-bf6em8e0a8.jpg?width=960&amp;format=webp" />
   </entry>
 </feed>
