@@ -139,6 +139,14 @@
    "past_titles": [
     "Arena Direct for Lorwyn Eclipsed, December 18–20"
    ]
+  },
+  "https://magic.wizards.com/en/news/mtg-arena/ranked-season": {
+   "title": "MTG Arena Ranked Season Details",
+   "summary": "Play ranked MTG Arena events to earn prizes, card styles, and build your rank toward an invitation to the Qualifier Weekend event.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg",
+   "category": "MTG Arena",
+   "published": "2026-12-31T17:00:00Z",
+   "first_seen": "2026-12-31T23:42:42Z"
   }
  },
  "page_failures": {}
