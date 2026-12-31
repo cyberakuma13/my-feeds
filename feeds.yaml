@@ -44,6 +44,7 @@ feeds:
   - id: magic-news
     title: "Magic: The Gathering News"
     homepage: https://magic.wizards.com/en/news
+    reused_addresses: true           # "Arena Direct" posts share one address; a new headline = a new article
     methods:
       - type: page_links
         urls:

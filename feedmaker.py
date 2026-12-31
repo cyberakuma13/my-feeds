@@ -392,6 +392,19 @@ def save_state(source_id, state, listed):
     )
 
 
+def is_reused(item, known, source):
+    """Has the site put a different article at an address we already know?
+
+    Only for sites with "reused_addresses: true". A headline this address had
+    before doesn't count, so an out-of-date copy of the page causes no repeats.
+    """
+    return (
+        source.get("reused_addresses", False)
+        and item["title"] != known["title"]
+        and item["title"] not in known.get("past_titles", [])
+    )
+
+
 def remember(items, source, state, fetcher, now, page_limit):
     """Add new articles to the state. Returns the addresses added."""
     added = []
@@ -399,7 +412,8 @@ def remember(items, source, state, fetcher, now, page_limit):
     for position, item in enumerate(items):
         url = item["url"]
         known = state["items"].get(url)
-        if known:
+        reused = bool(known) and is_reused(item, known, source)
+        if known and not reused:
             # Never touch the dates. Only fill in details that were missing.
             for key in ("summary", "image", "category"):
                 if item[key] and not known.get(key):
@@ -424,13 +438,28 @@ def remember(items, source, state, fetcher, now, page_limit):
             item = {**item, **{k: v for k, v in details.items() if v and (k != "summary" or not item["summary"])}}
             state["page_failures"].pop(url, None)
 
+        published = publish_time(item["date"], now, position)
+        extra = {}
+        if reused:
+            print(f"    new article at a reused address: {item['title']}")
+            # The site may keep the old article's time; then use the time seen.
+            if to_iso(published) <= known["published"]:
+                published = publish_time(None, now, position)
+            extra = {
+                # Feed readers skip an id they already know, so it needs its own.
+                "id": f"{url}#{to_iso(now)}",
+                "past_titles": known.get("past_titles", []) + [known["title"]],
+            }
+            del state["items"][url]  # so that it is saved in a new article's place
+
         state["items"][url] = {
             "title": item["title"],
             "summary": item["summary"],
             "image": item["image"],
             "category": item["category"],
-            "published": to_iso(publish_time(item["date"], now, position)),
+            "published": to_iso(published),
             "first_seen": to_iso(now),
+            **extra,
         }
         added.append(url)
     return added
@@ -466,7 +495,7 @@ def build_atom(source, entries, base_url):
     for url, article in entries:
         entry = add(feed, "entry")
         add(entry, "title", article["title"])
-        add(entry, "id", url)
+        add(entry, "id", article.get("id", url))
         add(entry, "link", rel="alternate", type="text/html", href=url)
         add(entry, "published", article["published"])
         add(entry, "updated", article["published"])
