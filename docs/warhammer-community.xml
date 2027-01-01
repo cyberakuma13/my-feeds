@@ -4,10 +4,50 @@
   <id>https://cyberakuma13.github.io/my-feeds/warhammer-community.xml</id>
   <link rel="self" type="application/atom+xml" href="https://cyberakuma13.github.io/my-feeds/warhammer-community.xml" />
   <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/" />
-  <updated>2026-12-31T17:57:01Z</updated>
+  <updated>2027-01-01T16:47:27Z</updated>
   <author>
     <name>Warhammer Community</name>
   </author>
+  <entry>
+    <title>Classic Khorne kits return via Made to Order</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order/" />
+    <published>2027-01-01T16:47:27Z</published>
+    <updated>2027-01-01T16:47:27Z</updated>
+    <category term="Warhammer Age of Sigmar" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/daemons_mto-jan01-1-feature-d8o0dw7xny.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Lead the charge into 2027 with classic followers of the Blood God.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/daemons_mto-jan01-1-feature-d8o0dw7xny.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Black Library Book of the Year 2026 – The winners revealed</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/sqpyz6jg/black-library-book-of-the-year-2026-the-winners-revealed/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/sqpyz6jg/black-library-book-of-the-year-2026-the-winners-revealed/" />
+    <published>2027-01-01T16:47:26Z</published>
+    <updated>2027-01-01T16:47:26Z</updated>
+    <category term="Black Library" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/bookofyear2026winner-jan01-1-feature-hz75ur7x1q.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Find out which book you voted into the top spot.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/bookofyear2026winner-jan01-1-feature-hz75ur7x1q.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>The Monster New Year Warhammer Preview – Tune in next Friday!</title>
+    <id>https://www.warhammer-community.com/en-gb/articles/5tvtpxkq/the-monster-new-year-warhammer-preview-tune-in-next-friday/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/5tvtpxkq/the-monster-new-year-warhammer-preview-tune-in-next-friday/" />
+    <published>2027-01-01T16:47:25Z</published>
+    <updated>2027-01-01T16:47:25Z</updated>
+    <category term="Warhammer Preview Show" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/1-feature-cyufrfozar.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Don’t miss any of the big reveals this week.&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-28-12/1-feature-cyufrfozar.jpg?width=960&amp;format=webp" />
+  </entry>
+  <entry>
+    <title>Monster New Year Preview Show Announced | Warhammer</title>
+    <id>https://www.warhammer-community.com/en-gb/videos/8t8frrp2/monster-new-year-preview-show-announced-warhammer/</id>
+    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/videos/8t8frrp2/monster-new-year-preview-show-announced-warhammer/" />
+    <published>2027-01-01T16:47:24Z</published>
+    <updated>2027-01-01T16:47:24Z</updated>
+    <category term="Warhammer Preview Show" />
+    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/january-preview-invite-thumbnail-16x9-ilmxlcihd3.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;The Monster New Year Preview Show 2027 is happening at 7pm GMT on Friday 8th January. See you there!&lt;/p&gt;</summary>
+    <media:thumbnail url="https://assets.warhammer-community.com/img/january-preview-invite-thumbnail-16x9-ilmxlcihd3.jpg?width=960&amp;format=webp" />
+  </entry>
   <entry>
     <title>Brainboyz – End of Year Special: 2026</title>
     <id>https://www.warhammer-community.com/en-gb/videos/e63uen5q/brainboyz-end-of-year-special-2026/</id>
@@ -466,45 +506,5 @@
     <category term="Downloads" />
     <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/xmascountdown17-1-feature-9bkmhpnmad.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Bring doom and destruction to Warhammer: The Old World with thematic new Battle March forces.&lt;/p&gt;</summary>
     <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/xmascountdown17-1-feature-9bkmhpnmad.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Armies of Renown – Harmony in Grand Cathay</title>
-    <id>https://www.warhammer-community.com/en-gb/videos/4kzb8q44/armies-of-renown-harmony-in-grand-cathay/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/videos/4kzb8q44/armies-of-renown-harmony-in-grand-cathay/" />
-    <published>2026-12-17T19:06:45Z</published>
-    <updated>2026-12-17T19:06:45Z</updated>
-    <category term="Warhammer Plus" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/thumb_aor_grand_cathay-x0o3j5ernj.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Warhammer: The Old World makes its Armies of Renown debut! Black Library&amp;#x27;s Rhuairidh James joins Ed to show off his vast Grand Cathay collection and share some valuable advice on batch painting, wrangling a large army, and more.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/thumb_aor_grand_cathay-x0o3j5ernj.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Astartes II – Meet the Squad: Day 4</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/" />
-    <published>2026-12-17T19:06:44Z</published>
-    <updated>2026-12-17T19:06:44Z</updated>
-    <category term="Animations" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Get to know the unit from the Warhammer 40,000 animation.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Congratulations to the 2026 Warhammer Heroes winners</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/" />
-    <published>2026-12-17T13:24:12Z</published>
-    <updated>2026-12-17T13:24:12Z</updated>
-    <category term="Warhammer Heroes" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Celebrating this year’s paragons of Warhammer positivity.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg?width=960&amp;format=webp" />
-  </entry>
-  <entry>
-    <title>Christmas Countdown 16: Warcry rules updates</title>
-    <id>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates/</id>
-    <link rel="alternate" type="text/html" href="https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates/" />
-    <published>2026-12-16T23:26:11Z</published>
-    <updated>2026-12-16T23:26:11Z</updated>
-    <category term="Downloads" />
-    <summary type="html">&lt;p&gt;&lt;img src="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/xmascountdown16-1-feature-dfbekavvnv.jpg?width=960&amp;amp;format=webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Download the latest rules for the Mortal Realms skirmish game.&lt;/p&gt;</summary>
-    <media:thumbnail url="https://assets.warhammer-community.com/img/articles/0-2026/december/wc-14-12/xmascountdown16-1-feature-dfbekavvnv.jpg?width=960&amp;format=webp" />
   </entry>
 </feed>
